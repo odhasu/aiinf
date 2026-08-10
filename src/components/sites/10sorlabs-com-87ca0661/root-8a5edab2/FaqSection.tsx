@@ -67,11 +67,11 @@ export function FaqSection() {
   return (
     <section id="faq" className="px-5 py-[var(--pe-section-y)]">
       <div className="mx-auto max-w-[760px]">
-        <h2 className="mb-5 text-[clamp(1.55rem,5.5vw,2rem)] font-semibold leading-[1.2] tracking-[-0.015em] text-[var(--pe-ink)]">
+        <h2 className="mb-7 text-[clamp(1.6rem,5.5vw,2rem)] font-semibold leading-[1.15] tracking-[-0.015em] text-[var(--pe-ink)]">
           Frequently asked questions
         </h2>
 
-        <div className="grid gap-2.5">
+        <div className="grid gap-3">
           {faqItems.map((item, index) => {
             const isOpen = openItems.has(index);
             const triggerId = `faq-trigger-${index}`;
@@ -86,7 +86,7 @@ export function FaqSection() {
                   <button
                     id={triggerId}
                     type="button"
-                    className="flex w-full items-center justify-between gap-5 px-5 py-[18px] text-left text-[0.95rem] font-semibold leading-[1.4] text-[var(--pe-ink)] outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--pe-accent)]"
+                    className="flex w-full items-center justify-between gap-5 px-5 py-[18px] text-left text-[16px] font-semibold leading-[1.4] text-[var(--pe-ink)] outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--pe-accent)]"
                     aria-expanded={isOpen}
                     aria-controls={answerId}
                     onClick={() => toggleItem(index)}

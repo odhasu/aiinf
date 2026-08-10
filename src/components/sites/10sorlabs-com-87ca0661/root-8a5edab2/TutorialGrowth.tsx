@@ -42,7 +42,7 @@ function CheckList({ items }: { items: string[] }) {
 
 export function TutorialGrowth() {
   return (
-    <section className="px-5 pb-[var(--pe-section-y)]">
+    <section className="px-5 pb-[calc(var(--pe-section-y)+30px)] min-[750px]:pb-[calc(var(--pe-section-y)-8px)]">
       <div className="mx-auto max-w-[760px]">
         <h2 className="text-[clamp(1.55rem,5.5vw,2rem)] font-semibold leading-[1.2] tracking-[-0.015em] text-[var(--pe-ink)]">
           13 step-by-step tutorials

@@ -38,9 +38,9 @@ const paymentMethods = [
 
 function FeatureList({ items }: { items: readonly string[] }) {
   return (
-    <ul className="mt-4 grid gap-3">
+    <ul className="mt-3.5 grid gap-2.5">
       {items.map((item) => (
-        <li key={item} className="flex items-start gap-3 text-[15px] leading-[1.45] text-[#1B1D1A]">
+        <li key={item} className="flex items-start gap-2.5 text-[15.2px] leading-[1.45] text-[#1B1D1A]">
           <CheckIcon className="mt-[2px] size-[17px] shrink-0 text-[#4F63E8]" />
           <span>{item}</span>
         </li>
@@ -51,7 +51,7 @@ function FeatureList({ items }: { items: readonly string[] }) {
 
 function FeatureGroups({ mobile = false }: { mobile?: boolean }) {
   return (
-    <div className={mobile ? "mt-14 border-t border-[#E6E7E0] pt-11" : ""}>
+    <div className={mobile ? "mt-9 border-t border-[#E6E7E0] pt-8" : ""}>
       <div>
         <h3 className="text-[16px] leading-6 font-semibold">What you get:</h3>
         <FeatureList items={includedItems} />
@@ -66,10 +66,10 @@ function FeatureGroups({ mobile = false }: { mobile?: boolean }) {
 
 function ConversionControls() {
   return (
-    <div className="mt-8">
+    <div className="mt-6 md:mt-8">
       <a
         href="https://10sorlabs.com/pages/img2prompt"
-        className="flex min-h-[40px] items-center justify-center gap-2 rounded-full border border-[#BFC5EE] px-5 py-3 text-center text-[11px] leading-[1.45] font-semibold tracking-[0.1em] text-[#4F63E8] uppercase no-underline transition-opacity duration-150 hover:opacity-75"
+        className="flex items-center justify-center gap-2 rounded-full border border-[#BFC5EE] px-3.5 py-[9px] text-center text-[11.52px] leading-[1.6] font-semibold tracking-[0.1em] text-[#4F63E8] uppercase no-underline transition-opacity duration-150 hover:opacity-75"
       >
         <span>Limited offer: 50 free Img2Prompt generations included</span>
         <ExternalLinkIcon className="size-3.5 shrink-0" />
@@ -127,11 +127,11 @@ export function FinalCta() {
   return (
     <section className="px-5 py-[var(--pe-section-y)]">
       <div className="mx-auto max-w-[1100px]">
-        <h2 className="text-[clamp(1.85rem,5vw,2rem)] leading-[1.2] font-semibold tracking-[-0.015em] text-[#1B1D1A]">
+        <h2 className="text-[clamp(1.75rem,5vw,2rem)] leading-[1.15] font-semibold tracking-[-0.015em] text-[#1B1D1A]">
           Everything you could ever need
         </h2>
 
-        <div className="mt-11 grid gap-0 md:grid-cols-2 md:gap-16">
+        <div className="mt-6 grid gap-0 md:mt-11 md:grid-cols-2 md:gap-16">
           <div className="md:sticky md:top-20 md:self-start">
             <img
               src={`${ASSET_ROOT}/images/toolkit-package.webp`}

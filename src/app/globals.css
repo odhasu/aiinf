@@ -98,7 +98,7 @@
 
 .ten-sor-labs-page button,
 .ten-sor-labs-page a {
-  font: inherit;
+  font-family: inherit;
 }
 
 .ten-sor-labs-page :focus-visible {

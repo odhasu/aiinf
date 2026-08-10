@@ -85,7 +85,7 @@ export function HeaderCart({ hasProduct, onClearProduct }: HeaderCartProps) {
   return (
     <>
       <header className="sticky top-0 z-[100] h-[67px] border-b border-[#E6E7E0] bg-[#F6F7FB]">
-        <div className="mx-auto flex h-full max-w-[1100px] items-center justify-between px-5">
+        <div className="flex h-full w-full items-center justify-between px-5">
           <Link
             href="/"
             className="flex items-center gap-2.5 rounded-md text-[16px] font-semibold text-[#1B1D1A] no-underline"
@@ -110,7 +110,7 @@ export function HeaderCart({ hasProduct, onClearProduct }: HeaderCartProps) {
             aria-expanded={isOpen}
             aria-controls={titleId}
             onClick={() => setIsOpen(true)}
-            className="flex size-10 cursor-pointer items-center justify-center rounded-full border border-[#E6E7E0] bg-white text-[#1B1D1A] shadow-[0_1px_2px_rgba(20,30,20,0.04)] transition-[background-color,border-color,transform] duration-150 hover:-translate-y-px hover:border-[#CFD1CA] hover:bg-[#FAFAFA]"
+            className="flex size-[38px] cursor-pointer items-center justify-center rounded-[12px] bg-transparent p-2 text-[#1B1D1A] transition-colors duration-150 hover:bg-black/5"
           >
             <CartIcon className="size-[22px]" />
           </button>
