@@ -7,8 +7,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -46,6 +47,74 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+.ten-sor-labs-page {
+  --pe-bg: #f6f7fb;
+  --pe-surface: #ffffff;
+  --pe-ink: #1b1d1a;
+  --pe-muted: #5e635c;
+  --pe-accent: #4f63e8;
+  --pe-accent-strong: color-mix(in srgb, #4f63e8 88%, #000000);
+  --pe-accent-soft: color-mix(in srgb, #4f63e8 10%, #ffffff);
+  --pe-accent-line: color-mix(in srgb, #4f63e8 28%, #e6e7e0);
+  --pe-border: #e6e7e0;
+  --pe-cta: #14161a;
+  --pe-cta-strong: #000000;
+  --pe-code-bg: #16191c;
+  --pe-code-ink: #e8eae6;
+  --pe-code-muted: #8a8f88;
+  --pe-radius: 20px;
+  --pe-radius-sm: 12px;
+  --pe-radius-pill: 999px;
+  --pe-shadow-sm: 0 1px 2px rgba(20, 30, 20, 0.04);
+  --pe-shadow-md: 0 1px 2px rgba(20, 30, 20, 0.04),
+    0 14px 36px rgba(20, 30, 20, 0.05);
+  --pe-shadow-lg: 0 1px 2px rgba(20, 30, 20, 0.04),
+    0 18px 44px rgba(20, 30, 20, 0.07);
+  --pe-section-y: clamp(48px, 7vw, 96px);
+  --pe-pad-x: 20px;
+  --pe-max: 1100px;
+  --pe-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  --pe-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+  min-height: 100vh;
+  background: var(--pe-bg);
+  color: var(--pe-ink);
+  font-family: var(--pe-font);
+}
+
+.ten-sor-labs-page,
+.ten-sor-labs-page * {
+  box-sizing: border-box;
+}
+
+.ten-sor-labs-page img,
+.ten-sor-labs-page video,
+.ten-sor-labs-page svg {
+  display: block;
+}
+
+.ten-sor-labs-page button,
+.ten-sor-labs-page a {
+  font: inherit;
+}
+
+.ten-sor-labs-page :focus-visible {
+  outline: 2px solid var(--pe-accent-strong);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ten-sor-labs-page *,
+  .ten-sor-labs-page *::before,
+  .ten-sor-labs-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 :root {
