@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import {
   useRef,
   useState,
@@ -9,6 +8,8 @@ import {
 } from "react";
 
 import type { TenSorCarouselCard } from "@/types/ten-sor-labs";
+
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const assetRoot = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
 
@@ -250,28 +251,10 @@ export function MediaCarousel() {
                 transform: `translate3d(calc(-50% + (var(--fan-gap) * ${position}) + ${dragOffset}px), -50%, ${depth}px) rotateY(${rotationY}deg) rotateZ(${rotationZ}deg) scale(${scale})`,
               }}
             >
-              {card.kind === "video" ? (
-                <video
-                  aria-label={card.alt}
-                  autoPlay
-                  className="h-full w-full object-cover"
-                  loop
-                  muted
-                  playsInline
-                  preload="metadata"
-                >
-                  <source src={card.src} type="video/webm" />
-                </video>
-              ) : (
-                <Image
-                  src={card.src}
-                  alt={card.alt}
-                  fill
-                  draggable={false}
-                  sizes="(min-width: 750px) 440px, 275px"
-                  className="object-cover"
-                />
-              )}
+              <MediaPlaceholder
+                description={card.alt}
+                className="h-full w-full"
+              />
             </div>
           );
         })}

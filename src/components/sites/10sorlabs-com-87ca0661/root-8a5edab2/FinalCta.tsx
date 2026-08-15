@@ -1,4 +1,5 @@
 import { CheckIcon, ExternalLinkIcon } from "../shared/icons";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const ASSET_ROOT = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
 
@@ -133,13 +134,9 @@ export function FinalCta() {
 
         <div className="mt-6 grid gap-0 md:mt-11 md:grid-cols-2 md:gap-16">
           <div className="md:sticky md:top-20 md:self-start">
-            <img
-              src={`${ASSET_ROOT}/images/toolkit-package.webp`}
-              alt="The 10sorlabs toolkit workflows, tutorials, growth playbooks, and resources"
-              width="518"
-              height="648"
-              loading="lazy"
-              className="aspect-[4/5] w-full rounded-[20px] object-cover"
+            <MediaPlaceholder
+              description="The 10sorlabs toolkit workflows, tutorials, growth playbooks, and resources"
+              className="aspect-[4/5] w-full rounded-[20px]"
             />
           </div>
 

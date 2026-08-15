@@ -1,4 +1,4 @@
-const ASSET_ROOT = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const learningPoints = [
   "Create realistic AI faces and avatars",
@@ -14,25 +14,10 @@ export function ProductHero() {
     <section className="px-5 py-12 min-[750px]:pt-8 min-[750px]:pb-24">
       <div className="mx-auto max-w-[760px]">
         <div className="relative aspect-[3/4] overflow-hidden rounded-[20px] bg-[#16191C] min-[750px]:aspect-[5/4]">
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            aria-label="AI-generated influencer preview"
-            className="h-full w-full object-cover"
-          >
-            <source src={`${ASSET_ROOT}/videos/hero.webm`} type="video/webm" />
-            Your browser does not support the video tag.
-          </video>
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-black/75 via-black/25 to-transparent"
+          <MediaPlaceholder
+            description="AI-generated influencer preview"
+            className="h-full w-full"
           />
-          <span className="absolute bottom-4 left-4 rounded-full bg-black/55 px-4 py-2 text-[12px] leading-none font-semibold tracking-[0.08em] text-white uppercase">
-            100% AI-generated
-          </span>
         </div>
 
         <div className="pt-6">

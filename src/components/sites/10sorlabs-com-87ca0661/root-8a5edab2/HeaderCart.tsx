@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 
 import { CartIcon, CloseIcon } from "../shared/icons";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const ASSET_ROOT = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
 
@@ -161,12 +162,9 @@ export function HeaderCart({ hasProduct, onClearProduct }: HeaderCartProps) {
             <div className="flex min-h-0 flex-1 flex-col pt-10">
               <div className="flex gap-4 border-b border-[#E6E7E0] pb-6">
                 <div className="relative h-[96px] w-[77px] shrink-0 overflow-hidden rounded-[12px] bg-[#F6F7FB]">
-                  <Image
-                    src={`${ASSET_ROOT}/images/toolkit-package.webp`}
-                    alt="10sorlabs AI Toolkit"
-                    fill
-                    sizes="77px"
-                    className="object-cover"
+                  <MediaPlaceholder
+                    description="10sorlabs AI Toolkit"
+                    className="h-full w-full px-2 text-[9px] tracking-[0.08em]"
                   />
                 </div>
                 <div className="flex min-w-0 flex-1 flex-col">

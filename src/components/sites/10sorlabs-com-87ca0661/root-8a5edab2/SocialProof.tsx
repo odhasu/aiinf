@@ -1,31 +1,25 @@
-import Image from "next/image";
-
-const assetRoot = "/sites/10sorlabs-com-87ca0661/root-8a5edab2/images";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const testimonials = [
   {
-    src: `${assetRoot}/testimonial-discord.webp`,
+    id: "discord",
     alt: "User sharing toolkit earnings in Discord",
-    width: 687,
-    height: 519,
+    aspectClass: "aspect-[687/519]",
   },
   {
-    src: `${assetRoot}/testimonial-marketing.webp`,
+    id: "marketing",
     alt: "User sharing viral content results",
-    width: 800,
-    height: 1288,
+    aspectClass: "aspect-[800/1288]",
   },
   {
-    src: `${assetRoot}/testimonial-instagram.webp`,
+    id: "instagram",
     alt: "User sharing earnings and a thank-you message",
-    width: 800,
-    height: 1218,
+    aspectClass: "aspect-[800/1218]",
   },
   {
-    src: `${assetRoot}/testimonial-review.webp`,
+    id: "review",
     alt: "User sharing social media growth results",
-    width: 800,
-    height: 1045,
+    aspectClass: "aspect-[800/1045]",
   },
 ] as const;
 
@@ -45,14 +39,13 @@ export function SocialProof() {
 
         <div className="columns-1 [column-gap:14px] min-[640px]:columns-2">
           {testimonials.map((testimonial) => (
-            <div key={testimonial.src} className="mb-3.5 break-inside-avoid">
-              <Image
-                src={testimonial.src}
-                alt={testimonial.alt}
-                width={testimonial.width}
-                height={testimonial.height}
-                sizes="(min-width: 800px) 373px, (min-width: 640px) calc(50vw - 27px), calc(100vw - 40px)"
-                className="h-auto w-full rounded-[20px] border border-[var(--pe-border)] shadow-[var(--pe-shadow-md)]"
+            <div
+              key={testimonial.id}
+              className={`mb-3.5 break-inside-avoid ${testimonial.aspectClass}`}
+            >
+              <MediaPlaceholder
+                description={testimonial.alt}
+                className="h-full w-full rounded-[20px] border border-[var(--pe-border)] shadow-[var(--pe-shadow-md)]"
               />
             </div>
           ))}

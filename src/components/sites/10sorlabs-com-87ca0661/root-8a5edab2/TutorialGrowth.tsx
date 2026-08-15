@@ -1,6 +1,5 @@
 import { CheckIcon } from "../shared/icons";
-
-const assetRoot = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const tutorials = [
   "ComfyUI setup",
@@ -52,14 +51,9 @@ export function TutorialGrowth() {
           essential information
         </p>
 
-        <video
-          className="my-5 aspect-video w-full rounded-[12px] object-cover"
-          src={`${assetRoot}/videos/tutorials.webm`}
-          aria-label="Preview of the step-by-step tutorials"
-          autoPlay
-          muted
-          loop
-          playsInline
+        <MediaPlaceholder
+          className="my-5 aspect-video w-full rounded-[12px]"
+          description="Preview of the step-by-step tutorials"
         />
 
         <CheckList items={tutorials} />
@@ -77,11 +71,9 @@ export function TutorialGrowth() {
             <CheckList items={growthPlaybooks} />
           </div>
 
-          <img
-            className="mx-auto my-5 aspect-[4/5] w-full rounded-[12px] object-cover min-[750px]:w-3/5"
-            src={`${assetRoot}/images/growth-playbooks.png`}
-            alt="Two social media growth playbooks included with the toolkit"
-            draggable={false}
+          <MediaPlaceholder
+            className="mx-auto my-5 aspect-[4/5] w-full rounded-[12px] min-[750px]:w-3/5"
+            description="Two social media growth playbooks included with the toolkit"
           />
         </div>
 

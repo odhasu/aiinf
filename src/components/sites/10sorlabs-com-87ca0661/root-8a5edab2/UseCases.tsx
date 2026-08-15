@@ -1,8 +1,5 @@
-import Image from "next/image";
-
 import { CheckIcon } from "../shared/icons";
-
-const assetRoot = "/sites/10sorlabs-com-87ca0661/root-8a5edab2";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 const useCases = [
   "Full AI influencers, monetizing through brand deals and fan platforms",
@@ -40,53 +37,31 @@ export function UseCases() {
 
       <div className="mx-auto mt-6 grid max-w-[760px] grid-cols-2 gap-2.5">
         <div className="relative aspect-[3/5] overflow-hidden rounded-[12px] bg-[var(--pe-surface)]">
-          <Image
-            src={`${assetRoot}/images/use-case-account-2.webp`}
-            alt="AI influencer Instagram account"
-            fill
-            sizes="(min-width: 800px) 375px, calc(50vw - 25px)"
-            className="object-cover"
+          <MediaPlaceholder
+            description="AI influencer Instagram account"
+            className="h-full w-full"
           />
         </div>
 
         <div className="relative aspect-[3/5] overflow-hidden rounded-[12px] bg-[var(--pe-surface)]">
-          <Image
-            src={`${assetRoot}/images/use-case-account-3.webp`}
-            alt="AI creator Instagram account"
-            fill
-            sizes="(min-width: 800px) 375px, calc(50vw - 25px)"
-            className="object-cover"
+          <MediaPlaceholder
+            description="AI creator Instagram account"
+            className="h-full w-full"
           />
         </div>
 
         <div className="aspect-[3/5] overflow-hidden rounded-[12px] bg-[var(--pe-surface)]">
-          <video
-            aria-label="AI-generated creator short-form video"
-            autoPlay
-            className="h-full w-full object-cover"
-            loop
-            muted
-            playsInline
-            preload="metadata"
-          >
-            <source src={`${assetRoot}/videos/use-case-1.webm`} type="video/webm" />
-            Your browser does not support the video tag.
-          </video>
+          <MediaPlaceholder
+            description="AI-generated creator short-form video"
+            className="h-full w-full"
+          />
         </div>
 
         <div className="aspect-[3/5] overflow-hidden rounded-[12px] bg-[var(--pe-surface)]">
-          <video
-            aria-label="AI-generated influencer short-form video"
-            autoPlay
-            className="h-full w-full object-cover"
-            loop
-            muted
-            playsInline
-            preload="metadata"
-          >
-            <source src={`${assetRoot}/videos/use-case-2.webm`} type="video/webm" />
-            Your browser does not support the video tag.
-          </video>
+          <MediaPlaceholder
+            description="AI-generated influencer short-form video"
+            className="h-full w-full"
+          />
         </div>
       </div>
 

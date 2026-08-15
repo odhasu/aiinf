@@ -10,6 +10,7 @@ import type {
 } from "@/types/ten-sor-labs";
 
 import { ComparisonIcon } from "../shared/icons";
+import { MediaPlaceholder } from "../shared/MediaPlaceholder";
 
 interface ComparisonSliderProps {
   item: TenSorComparisonItem;
@@ -21,26 +22,10 @@ function clampPosition(value: number) {
 }
 
 function ComparisonMedia({ asset }: { asset: TenSorMediaAsset }) {
-  if (asset.kind === "video") {
-    return (
-      <video
-        className="h-full w-full object-cover"
-        src={asset.src}
-        aria-label={asset.alt}
-        autoPlay
-        muted
-        loop
-        playsInline
-      />
-    );
-  }
-
   return (
-    <img
-      className="h-full w-full object-cover"
-      src={asset.src}
-      alt={asset.alt}
-      draggable={false}
+    <MediaPlaceholder
+      description={asset.alt}
+      className="h-full w-full"
     />
   );
 }
